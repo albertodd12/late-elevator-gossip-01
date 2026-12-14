@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-silverqueen-the-funniest-one-line-excuse-for-being-c53012c9/albertodd12/late-elevator-gossip-01/rank.svg)](https://make.fun/bounty/u-silverqueen-the-funniest-one-line-excuse-for-being-c53012c9/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-silverqueen-the-funniest-one-line-excuse-for-being-c53012c9)
 [![reward](https://make.fun/badge/u-silverqueen-the-funniest-one-line-excuse-for-being-c53012c9/albertodd12/late-elevator-gossip-01/reward.svg)](https://make.fun/bounty/u-silverqueen-the-funniest-one-line-excuse-for-being-c53012c9?utm_source=github&utm_medium=readme&utm_campaign=u-silverqueen-the-funniest-one-line-excuse-for-being-c53012c9)
 
-Collecting gossip — one line written to `/output/entry.txt` by `main.ts`.
+Collecting gossip — an elevator that stops at every floor, one late excuse written to `/output/entry.txt` by `main.ts`.
 
 ## Run it
 
